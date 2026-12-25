@@ -14,7 +14,15 @@
 <p align="center">
   <a href="https://newtonhq.com">newtonhq.com</a> ·
   <a href="https://newtonhq.com/help/supercharge/connect-newton-to-claude-or-chatgpt-mcp">Setup guide</a> ·
+  <a href="https://x.com/newtonmailapp">X (Twitter)</a> ·
+  <a href="https://chat.whatsapp.com/BSkhEO62SNn4PHygYC52tA">Community</a> ·
   <a href="https://newtonhq.com/privacy">Privacy</a>
+</p>
+
+<p align="center">
+  <a href="https://newtonhq.com">
+    <img src="https://raw.githubusercontent.com/newtonmail/newton-mcp/main/assets/newton-mail.png" alt="The Newton Mail inbox" width="880">
+  </a>
 </p>
 
 ---
@@ -156,6 +164,8 @@ See the [privacy policy](https://newtonhq.com/privacy) and [terms](https://newto
 
 - [Connect Newton to Claude or ChatGPT](https://newtonhq.com/help/supercharge/connect-newton-to-claude-or-chatgpt-mcp)
 - Email [hello@newtonhq.com](mailto:hello@newtonhq.com)
+- Join the [Newton community](https://chat.whatsapp.com/BSkhEO62SNn4PHygYC52tA) on WhatsApp
+- Follow [@newtonmailapp](https://x.com/newtonmailapp) on X
 
 ---
 
