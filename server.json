@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.newtonhq/newton",
+  "title": "Newton Mail",
+  "description": "Read, search, send and organize your Gmail, Outlook and IMAP mail from any AI assistant.",
+  "version": "1.0.0",
+  "websiteUrl": "https://newtonhq.com/help/supercharge/connect-newton-to-claude-or-chatgpt-mcp",
+  "repository": {
+    "url": "https://github.com/newtonmail/newton-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://account.newtonhq.com/newton-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["1024x1024"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://account.newtonhq.com/mcp"
+    }
+  ]
+}
