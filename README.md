@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://newtonhq.com">
-    <img src="https://raw.githubusercontent.com/newtonmail/newton-mcp/main/assets/newton-window.png" alt="The Newton Mail inbox" width="880">
+    <img src="https://raw.githubusercontent.com/newtonmail/newton-mcp/main/assets/newton-window.png?v=2" alt="The Newton Mail inbox" width="880">
   </a>
 </p>
 
