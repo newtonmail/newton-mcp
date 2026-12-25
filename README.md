@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://newtonhq.com">
-    <img src="https://account.newtonhq.com/newton-icon.png" alt="Newton Mail" width="96">
+    <img src="https://raw.githubusercontent.com/newtonmail/newton-mcp/main/assets/newton-logo.png" alt="Newton Mail" width="96">
   </a>
 </p>
 
@@ -14,9 +14,7 @@
 <p align="center">
   <a href="https://newtonhq.com">newtonhq.com</a> ·
   <a href="https://newtonhq.com/help/supercharge/connect-newton-to-claude-or-chatgpt-mcp">Setup guide</a> ·
-  <a href="https://x.com/newtonmailapp">X (Twitter)</a> ·
-  <a href="https://chat.whatsapp.com/BSkhEO62SNn4PHygYC52tA">Community</a> ·
-  <a href="https://newtonhq.com/privacy">Privacy</a>
+  <a href="https://x.com/newtonmailapp">X (Twitter)</a>
 </p>
 
 <p align="center">
